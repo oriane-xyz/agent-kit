@@ -2,7 +2,7 @@
 name: oriane-search
 description: "Required playbook before calling any Oriane MCP tool or REST endpoint (search_contents, search_profiles, acquire_contents, acquire_profiles, acquire_contents_task, acquire_profiles_task, create_asset). Prevents invalid query trees (required top-level operator, never top-level filters with OR), wasted credits and turns (projection/limit discipline, pricing/wallet checks before costly/live runs, no wasted count probes), missed results (multi-angle OR, visual search for scenes/objects, spoken vs written variants, native scripts, shadow reach), and wrong live vs batch task acquisition (>20 contents or >40 profiles). Load whenever the user asks to search, analyze, count, or fetch live/fresh Instagram, TikTok, or YouTube posts, reels, shorts, carousels, creators, influencers, brand mentions, shadow reach, sentiment, or profiles."
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Oriane

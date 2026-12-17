@@ -33,7 +33,7 @@ A live `default`/`full` content fetch can take several minutes. Results return n
 
 ## Credits, tasks, and errors
 
-- Pricing reasons: `acquire_{contents,profiles}_{basic,default,full}` per returned item (check `get_wallet_pricing` only if asked about prices).
+- Pricing reasons: `acquire_{contents,profiles}_{basic,default,full}` per returned item (call `get_wallet_pricing` — and `get_wallet` when balance could matter — before large live or batch runs).
 - Failed targets (`data.failures` with `target`, `platform`, `value`, `error: {code, message}`) are **free** — report them to the user.
 - Wallet must cover `limit` upfront (for tasks: `limit` per profile target + 1 per content target, or 1 per profile target).
 - **Timeout rule:** live calls debit after fetching, so a timed-out call may still bill. Never retry blindly — check the search index or use a task.
