@@ -17,9 +17,16 @@ Use Oriane MCP tools when connected; otherwise call REST (`https://connect.orian
 | Find profiles or resolve a named handle | `search_profiles` | `POST /rest/profiles/search` | Use `"operator": "and"` (`handle` + `platform`) |
 | Fetch named posts or latest posts of accounts **live** | `acquire_contents` | `POST /rest/contents/acquire` | 1–20 targets; `limit` ≤ 50 (`basic`) / ≤ 15 (`default`/`full`); `offset+limit` ≤ 100 |
 | Fetch named profiles **live** | `acquire_profiles` | `POST /rest/profiles/acquire` | 1–40 targets; `limit` ≤ 20 |
-| Batch live fetch (>20 content or >40 profile targets) | `acquire_contents_task`, `acquire_profiles_task` | `POST /rest/{contents,profiles}/acquire/task` | 1–200 content or 1–500 profile targets; read via `get_task` + `get_acquired_*` |
+| Batch live fetch contents (>20 targets) | `acquire_contents_task` | `POST /rest/contents/acquire/task` | 1–200 targets; background job |
+| Batch live fetch profiles (>40 targets) | `acquire_profiles_task` | `POST /rest/profiles/acquire/task` | 1–500 targets; background job |
+| Read contents fetched by a task | `get_acquired_contents` | `GET /rest/contents/acquire/task/{taskId}` | Free; paginate after task succeeds |
+| Read profiles fetched by a task | `get_acquired_profiles` | `GET /rest/profiles/acquire/task/{taskId}` | Free; paginate after task succeeds |
+| Check one acquisition task status | `get_task` | `GET /rest/tasks/{taskId}` | Free |
+| List acquisition tasks | `get_tasks` | `GET /rest/tasks` | Free |
 | Create text/image visual search asset | `create_asset` | `POST /rest/assets` | Reuse `data.id` across searches |
-| Balance, rates, workspace | `get_wallet`, `get_wallet_pricing`, `get_workspace` | `GET /rest/wallet`, `/rest/wallet/pricing`, `/rest/workspace` | Free; call for pricing/budget or before costly runs |
+| Check credit balance | `get_wallet` | `GET /rest/wallet` | Free; call for budget or before costly runs |
+| Check current credit rates | `get_wallet_pricing` | `GET /rest/wallet/pricing` | Free; call for pricing or before costly runs |
+| Check current workspace | `get_workspace` | `GET /rest/workspace` | Free |
 
 - **Default to index search.** Acquire live ONLY when the user names specific accounts/posts and needs fresher numbers than the index, or posts too recent / accounts too small (<5K followers) to be indexed. **Never acquire to discover by topic.**
 - **Switch to `*_task`** whenever named targets exceed live limits (>20 content targets or >40 profile targets) or the user wants a background batch—never split >20 contents or >40 profiles into dozens of live calls.
