@@ -1,0 +1,44 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "oriane",
+  "displayName": "Oriane",
+  "description": "Search Instagram, TikTok and YouTube posts, reels, shorts and creators by caption, transcript, on-screen text, visuals and engagement.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oriane",
+    "url": "https://www.oriane.xyz"
+  },
+  "logo": "images/logo.svg",
+  "suggestedPrompts": [
+    "Find TikToks over 1M views that talk about matcha",
+    "Which creators with 10K to 500K followers post about trail running?",
+    "Show me Instagram reels where a red sneaker is on screen"
+  ],
+  "homepage": "https://www.oriane.xyz",
+  "repository": "https://github.com/oriane-xyz/agent-kit",
+  "license": "MIT-0",
+  "keywords": [
+    "oriane",
+    "social media",
+    "social listening",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reels",
+    "shorts",
+    "influencer marketing",
+    "influencer search",
+    "creator discovery",
+    "brand monitoring",
+    "brand safety",
+    "sentiment analysis",
+    "video search",
+    "visual search",
+    "transcript search",
+    "hashtag tracking",
+    "trend analysis",
+    "competitive intelligence",
+    "marketing analytics",
+    "mcp"
+  ]
+}

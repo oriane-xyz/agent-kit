@@ -1,0 +1,38 @@
+{
+  "name": "oriane",
+  "version": "1.0.0",
+  "description": "Search Instagram, TikTok and YouTube posts, reels, shorts and creators by caption, transcript, on-screen text, visuals and engagement.",
+  "author": {
+    "name": "Oriane",
+    "url": "https://www.oriane.xyz"
+  },
+  "homepage": "https://www.oriane.xyz",
+  "repository": "https://github.com/oriane-xyz/agent-kit",
+  "license": "MIT-0",
+  "keywords": [
+    "oriane",
+    "social media",
+    "social listening",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reels",
+    "shorts",
+    "influencer marketing",
+    "influencer search",
+    "creator discovery",
+    "brand monitoring",
+    "brand safety",
+    "sentiment analysis",
+    "video search",
+    "visual search",
+    "transcript search",
+    "hashtag tracking",
+    "trend analysis",
+    "competitive intelligence",
+    "marketing analytics",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

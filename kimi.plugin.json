@@ -1,0 +1,46 @@
+{
+  "name": "oriane",
+  "version": "1.0.0",
+  "description": "Oriane gives AI agents search over Instagram, TikTok and YouTube posts, reels, shorts, carousels and creators: captions, transcripts, on-screen text, hashtags, mentions, visual similarity, engagement, sentiment and location. It also fetches named accounts and posts live.",
+  "keywords": [
+    "oriane",
+    "social media",
+    "social listening",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reels",
+    "shorts",
+    "influencer marketing",
+    "influencer search",
+    "creator discovery",
+    "brand monitoring",
+    "brand safety",
+    "sentiment analysis",
+    "video search",
+    "visual search",
+    "transcript search",
+    "hashtag tracking",
+    "trend analysis",
+    "competitive intelligence",
+    "marketing analytics",
+    "mcp"
+  ],
+  "author": "Oriane",
+  "homepage": "https://www.oriane.xyz",
+  "license": "MIT-0",
+  "skills": "./skills/",
+  "mcpServers": {
+    "oriane": {
+      "url": "https://connect.oriane.xyz/mcp",
+      "bearerTokenEnvVar": "ORIANE_APIKEY"
+    }
+  },
+  "interface": {
+    "displayName": "Oriane",
+    "shortDescription": "Search Instagram, TikTok and YouTube contents and creators.",
+    "longDescription": "Oriane gives AI agents search over Instagram, TikTok and YouTube posts, reels, shorts, carousels and creators: captions, transcripts, on-screen text, hashtags, mentions, visual similarity, engagement, sentiment and location. It also fetches named accounts and posts live.",
+    "developerName": "Oriane",
+    "websiteURL": "https://www.oriane.xyz"
+  }
+}

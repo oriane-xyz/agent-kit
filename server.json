@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.oriane/oriane",
+  "title": "Oriane",
+  "description": "Search Instagram, TikTok and YouTube contents and creators. Credit-metered API.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.oriane.xyz",
+  "repository": {
+    "url": "https://github.com/oriane-xyz/agent-kit",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://connect.oriane.xyz/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {ORIANE_APIKEY}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "ORIANE_APIKEY": {
+              "description": "Your Oriane API key. Sign up at https://app.oriane.xyz/signup?utm_source=mcp-registry&utm_medium=distribution, then create a key at https://app.oriane.xyz/billing/subscription?tab=api&utm_source=mcp-registry&utm_medium=distribution.",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
