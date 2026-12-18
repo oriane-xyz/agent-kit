@@ -1,0 +1,60 @@
+{
+  "name": "oriane-xyz",
+  "displayName": "Oriane",
+  "version": "1.0.3",
+  "description": "Oriane gives AI agents search over Instagram, TikTok and YouTube posts, reels, shorts, carousels and creators: captions, transcripts, on-screen text, hashtags, mentions, visual similarity, engagement, sentiment and location. It also fetches named accounts and posts live.",
+  "author": {
+    "name": "Oriane",
+    "url": "https://www.oriane.xyz"
+  },
+  "homepage": "https://www.oriane.xyz",
+  "repository": "https://github.com/oriane-xyz/agent-kit",
+  "license": "MIT-0",
+  "keywords": [
+    "oriane",
+    "social media",
+    "social listening",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reels",
+    "shorts",
+    "influencer marketing",
+    "influencer search",
+    "creator discovery",
+    "brand monitoring",
+    "brand safety",
+    "sentiment analysis",
+    "video search",
+    "visual search",
+    "transcript search",
+    "hashtag tracking",
+    "trend analysis",
+    "competitive intelligence",
+    "marketing analytics",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://connect.oriane.xyz/rest/docs",
+  "supportUrl": "https://www.oriane.xyz/contact-us",
+  "privacyPolicyUrl": "https://www.oriane.xyz/privacy-cookies",
+  "termsOfServiceUrl": "https://www.oriane.xyz/terms-of-service",
+  "userConfig": {
+    "ORIANE_APIKEY": {
+      "type": "string",
+      "title": "Oriane API key",
+      "description": "Your Oriane API key. Sign up at https://app.oriane.xyz/signup?utm_source=claude-code&utm_medium=distribution, then create a key at https://app.oriane.xyz/billing/subscription?tab=api&utm_source=claude-code&utm_medium=distribution.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "oriane": {
+      "type": "http",
+      "url": "https://connect.oriane.xyz/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.ORIANE_APIKEY}"
+      }
+    }
+  }
+}
