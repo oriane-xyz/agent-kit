@@ -3,8 +3,20 @@
   "name": "xyz.oriane/oriane",
   "title": "Oriane",
   "description": "Search Instagram, TikTok and YouTube contents and creators. Credit-metered API.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.oriane.xyz",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/oriane-xyz/agent-kit/main/images/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/oriane-xyz/agent-kit/main/images/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/oriane-xyz/agent-kit",
     "source": "github"
