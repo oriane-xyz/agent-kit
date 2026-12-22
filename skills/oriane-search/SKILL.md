@@ -1,13 +1,13 @@
 ---
 name: oriane-search
-description: "Required playbook before calling any Oriane MCP tool or REST endpoint (search_contents, search_profiles, acquire_contents, acquire_profiles, acquire_contents_task, acquire_profiles_task, create_asset). Prevents invalid query trees (required top-level operator, never top-level filters with OR), wasted credits and turns (projection/limit discipline, pricing/wallet checks before costly/live runs, no wasted count probes), missed results (multi-angle OR, visual search for scenes/objects, spoken vs written variants, native scripts, shadow reach), and wrong live vs batch task acquisition (>20 contents or >40 profiles). Load whenever the user asks to search, analyze, count, or fetch live/fresh Instagram, TikTok, or YouTube posts, reels, shorts, carousels, creators, influencers, brand mentions, shadow reach, sentiment, or profiles."
+description: Find what people show, say and write about a product, brand, place or topic in public social video with Oriane, and back every answer with quotes, frames and links. Use before calling any Oriane MCP tool or REST endpoint, and whenever the user asks to search, count, analyze or fetch Instagram, TikTok or YouTube posts, reels, shorts, carousels or creators, or asks about brand mentions, shadow reach or sentiment on them.
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
 ---
 
 # Oriane
 
-Search indexed Instagram, TikTok, and YouTube contents and creator profiles, or fetch named accounts and posts live.
+Search public social video by what is shown, said, or written on screen across Instagram, TikTok, and YouTube, or fetch named accounts and posts live.
 
 ## 1. Choose the right tool
 
@@ -101,4 +101,5 @@ Searches and acquisitions bill per returned row by projection (`basic` < `defaul
 
 - [patterns.md](references/patterns.md): validated JSON query templates (P1–P10) and complete filter/operator reference.
 - [acquiring.md](references/acquiring.md): live & background task acquisition rules, limits, polling, failures, and error codes.
-- [playbooks.md](references/playbooks.md): multi-step workflows (M1–M9: scouting, brand safety, account strategy, single video, social listening, product proof, shadow reach, place ranking, creator vs brand) and response field nuances.
+- [creators.md](references/creators.md): read before finding creators, checking whether one fits a brand, or telling creators from brands.
+- [playbooks.md](references/playbooks.md): multi-step workflows (account strategy, single video, social listening, product proof, shadow reach, place ranking) and response field nuances.
