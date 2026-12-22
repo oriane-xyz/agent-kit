@@ -2,7 +2,7 @@
 name: oriane-search
 description: Find what people show, say and write about a product, brand, place or topic in public social video with Oriane, and back every answer with quotes, frames and links. Use before calling any Oriane MCP tool or REST endpoint, and whenever the user asks to search, count, analyze or fetch Instagram, TikTok or YouTube posts, reels, shorts, carousels or creators, or asks about brand mentions, shadow reach or sentiment on them.
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
 ---
 
 # Oriane
