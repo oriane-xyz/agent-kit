@@ -164,6 +164,21 @@ Then install the skill with `npx skills add oriane-xyz/agent-kit --skill oriane-
 }
 ```
 
+### Junie
+
+`~/.junie/mcp/mcp.json`, with the key in place of the placeholder:
+
+```json
+{
+  "mcpServers": {
+    "oriane": {
+      "url": "https://connect.oriane.xyz/mcp",
+      "headers": { "Authorization": "Bearer YOUR_ORIANE_APIKEY" }
+    }
+  }
+}
+```
+
 ### OpenCode
 
 `opencode.json`:
@@ -291,7 +306,7 @@ Clients that install the server and the skill together from this repository:
 | Gemini CLI | `gemini extensions install https://github.com/oriane-xyz/agent-kit` |
 | Qwen Code | `qwen extensions install oriane-xyz/agent-kit` |
 | Hermes Agent | `hermes plugins install oriane-xyz/agent-kit` |
-| Factory Droid | `droid plugin marketplace add https://github.com/oriane-xyz/agent-kit` |
+| Factory Droid | `droid plugin marketplace add oriane-xyz/agent-kit`, then `droid plugin install oriane@agent-kit` |
 | Kimi Code CLI | `/plugins install https://github.com/oriane-xyz/agent-kit` |
 | Kiro | Powers → Import power from GitHub → `https://github.com/oriane-xyz/agent-kit` |
 | Devin | Customize → Plugins → add from repository `oriane-xyz/agent-kit` |

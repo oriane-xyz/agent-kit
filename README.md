@@ -9,6 +9,97 @@ This repository holds two things:
 - The connection to the Oriane MCP server at `https://connect.oriane.xyz/mcp` (Streamable HTTP, header `Authorization: Bearer <API key>`), written in the manifest format of each agent platform.
 - The Oriane skill in [`skills/oriane-search/`](skills/oriane-search/), which teaches an agent how to search Oriane and fetch named accounts and posts live.
 
+## Install
+
+First get an API key: [sign up](https://app.oriane.xyz/signup?utm_source=agent-kit&utm_medium=distribution), then [create a key](https://app.oriane.xyz/billing/subscription?tab=api&utm_source=agent-kit&utm_medium=distribution). The Free plan includes API and MCP access.
+
+Where a step below says that the key comes from `ORIANE_APIKEY`, set it before you start the agent, for example in `~/.bashrc` or `~/.zshrc`:
+
+```sh
+export ORIANE_APIKEY="<your key>"
+```
+
+Then ask your agent something like "Find the most viewed TikToks of the last month where someone makes matcha on camera".
+
+### Claude Code
+
+Run this inside Claude Code and paste the key when it asks:
+
+```text
+/plugin install oriane --marketplace oriane-xyz/agent-kit
+```
+
+If it does not ask, run `/plugin configure oriane@oriane`.
+
+For Claude on the web, desktop and mobile, see [llms-install.md](llms-install.md#claude-web-desktop-mobile).
+
+### Codex
+
+The key comes from `ORIANE_APIKEY`. The first command adds the server, the second one the skill:
+
+```sh
+codex mcp add oriane --url https://connect.oriane.xyz/mcp --bearer-token-env-var ORIANE_APIKEY
+npx skills add oriane-xyz/agent-kit --skill oriane-search -a codex -g
+```
+
+### Gemini CLI
+
+Paste the key when it asks:
+
+```sh
+gemini extensions install https://github.com/oriane-xyz/agent-kit
+```
+
+### Qwen Code
+
+The key comes from `ORIANE_APIKEY`. Choose `oriane` when it asks for a plugin:
+
+```sh
+qwen extensions install oriane-xyz/agent-kit
+```
+
+### Kimi Code
+
+The key comes from `ORIANE_APIKEY`. Run this inside Kimi Code, then `/reload`:
+
+```text
+/plugins install https://github.com/oriane-xyz/agent-kit
+```
+
+### Factory
+
+The key comes from `ORIANE_APIKEY`:
+
+```sh
+droid plugin marketplace add oriane-xyz/agent-kit
+droid plugin install oriane@agent-kit
+```
+
+### Junie
+
+Add the server to `~/.junie/mcp/mcp.json`, with your key in place of the placeholder:
+
+```json
+{
+  "mcpServers": {
+    "oriane": {
+      "url": "https://connect.oriane.xyz/mcp",
+      "headers": { "Authorization": "Bearer YOUR_ORIANE_APIKEY" }
+    }
+  }
+}
+```
+
+Then add the skill:
+
+```sh
+npx skills add oriane-xyz/agent-kit --skill oriane-search -a junie -g
+```
+
+### Other agents
+
+Cursor, VS Code, Windsurf, Cline, Kilo Code, OpenCode, Zed and more are in [llms-install.md](llms-install.md#2-add-the-server). You can also ask your agent to follow that file.
+
 ## For agents installing Oriane
 
 Follow [llms-install.md](llms-install.md). It explains how to get the API key from the user, how to configure each client, how to check the connection and how to install the skill.
