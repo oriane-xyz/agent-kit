@@ -6,6 +6,7 @@ Creators are people. Show what their public posts say and show, with links, and 
 - List creators alphabetically by handle. Posts can be sorted by views, date, or visual similarity; people cannot.
 - When the user asks who is best, put the evidence side by side in that same order and ask which topics matter most to them.
 - Never infer health, religion, politics, ethnicity, or sexual orientation, and never look for contact details beyond the public `profileEmails`.
+- Public email addresses come only from public Instagram, TikTok, and YouTube profile pages read as a logged-out visitor (not from the platforms' official APIs), held under GDPR legitimate interest (Article 6(1)(f); see https://www.oriane.xyz/compliance). Any creator or brand can opt out of indexing at https://www.oriane.xyz/opt-out or request access, correction, or deletion at privacy@oriane.xyz.
 
 ## Creators who post about a topic
 
